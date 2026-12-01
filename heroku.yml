@@ -3,4 +3,4 @@ build:
     web: Dockerfile
 
 run:
-  web: sh -c "N8N_PORT=$PORT n8n start"
+  web: sh -c "export N8N_PORT=$PORT && exec n8n start"
